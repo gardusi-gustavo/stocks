@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "name": "dashboard-stocks",
+  "name": "stocks",
   "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "application",
@@ -51,9 +51,7 @@
     "max_lines": 100
   },
   "data_classification": "public",
-  "depends_on": [
-    "gardusi-gustavo/database-stocks"
-  ],
+  "depends_on": [],
   "consumers": [],
   "files": {
     "infra_max_file_mb": 1,

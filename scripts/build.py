@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the static dashboard from a checked-out database."""
+"""Build the static dashboard from the local data directory."""
 from __future__ import annotations
 
 import argparse
@@ -52,7 +52,7 @@ def render(dataset: dict) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--database", required=True)
+    ap.add_argument("--database", default=".", help="workspace root that holds data/<domain>/")
     ap.add_argument("--out", default="dist")
     ap.add_argument("--date")
     args = ap.parse_args()

@@ -1,6 +1,6 @@
-# dashboard-stocks
+# stocks
 
-B3 movement dashboard. Static GitHub Pages site. Data is checked out from `gardusi-gustavo/database-stocks` at build time; there is no runtime CORS call.
+B3 movement dashboard. Static GitHub Pages site. Data lives in this repository under `data/`; there is no runtime CORS call.
 
 ## Repository facts
 
@@ -13,6 +13,6 @@ B3 movement dashboard. Static GitHub Pages site. Data is checked out from `gardu
 ## Build
 
 ```bash
-python3 scripts/build.py --database ../database --out dist
+python3 scripts/build.py --database . --out dist
 ```
 

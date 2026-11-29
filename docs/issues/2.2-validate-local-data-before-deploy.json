@@ -1,0 +1,18 @@
+{
+  "rank": "2.2",
+  "title": "Validate local data before deploy",
+  "context": "The application now owns its datasets under data/.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Build against data/stocks/ during CI and release.",
+    "expected_outcome": "A malformed or missing dataset fails before Pages deploys.",
+    "acceptance_criteria": [
+      "CI builds from the local data directory",
+      "The output contains data/stocks.json"
+    ]
+  },
+  "attempts": []
+}

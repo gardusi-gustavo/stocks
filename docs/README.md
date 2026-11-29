@@ -1,4 +1,4 @@
-# dashboard-stocks docs
+# stocks docs
 
 - [Data](data.md)
 - [Repository bootstrap](runbooks/repository-bootstrap.md)
